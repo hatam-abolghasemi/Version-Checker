@@ -149,9 +149,9 @@
     "updated_at": "2026-10-30T13:18:12Z"
   },
   "mimir": {
-    "version": "3.2.6",
-    "url": "https://github.com/grafana/mimir/releases/tag/mimir-3.2.6",
-    "updated_at": "2026-11-18T11:39:00Z"
+    "version": "3.2.7",
+    "url": "https://github.com/grafana/mimir/releases/tag/mimir-3.2.7",
+    "updated_at": "2026-11-30T21:35:23Z"
   },
   "nexus": {
     "version": "3.98.1-01",
