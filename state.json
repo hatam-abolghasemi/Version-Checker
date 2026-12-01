@@ -164,9 +164,9 @@
     "updated_at": "2026-11-20T00:51:03Z"
   },
   "nodejs": {
-    "version": "26.13.1",
-    "url": "https://github.com/nodejs/node/releases/tag/v26.13.1",
-    "updated_at": "2026-11-11T17:20:55Z"
+    "version": "26.14.0",
+    "url": "https://github.com/nodejs/node/releases/tag/v26.14.0",
+    "updated_at": "2026-12-01T10:11:20Z"
   },
   "openresty": {
     "version": "1.31.9.1",
