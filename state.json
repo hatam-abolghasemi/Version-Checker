@@ -1,8 +1,8 @@
 {
   "argocd": {
-    "version": "3.6.3",
-    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.3",
-    "updated_at": "2026-11-25T00:42:42Z"
+    "version": "3.6.4",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.4",
+    "updated_at": "2026-12-02T07:59:30Z"
   },
   "beats": {
     "version": "9.5.7",
