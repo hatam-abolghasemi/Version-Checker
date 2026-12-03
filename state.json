@@ -25,9 +25,9 @@
     "updated_at": "2026-11-17T12:45:03Z"
   },
   "containerd": {
-    "version": "2.4.2",
-    "url": "https://github.com/containerd/containerd/releases/tag/v2.4.2",
-    "updated_at": "2026-10-13T22:58:38Z"
+    "version": "2.4.3",
+    "url": "https://github.com/containerd/containerd/releases/tag/v2.4.3",
+    "updated_at": "2026-12-03T10:05:59Z"
   },
   "coredns": {
     "version": "1.15.0",
@@ -75,9 +75,9 @@
     "updated_at": "2026-10-30T13:18:12Z"
   },
   "gitlab-runner": {
-    "version": "19.6.1",
-    "url": "https://github.com/gitlabhq/gitlab-runner/releases/tag/v19.6.1",
-    "updated_at": "2026-11-24T16:07:44Z"
+    "version": "19.6.2",
+    "url": "https://github.com/gitlabhq/gitlab-runner/releases/tag/v19.6.2",
+    "updated_at": "2026-12-03T10:05:59Z"
   },
   "go": {
     "version": "1.27.4",
@@ -90,9 +90,9 @@
     "updated_at": "2026-11-25T00:42:42Z"
   },
   "haproxy": {
-    "version": "3.4.9",
-    "url": "https://www.haproxy.org/#:~:text=3.4.9",
-    "updated_at": "2026-11-26T20:22:32Z"
+    "version": "3.5.0",
+    "url": "https://www.haproxy.org/#:~:text=3.5.0",
+    "updated_at": "2026-12-03T10:05:59Z"
   },
   "harbor": {
     "version": "2.16.0",
@@ -105,9 +105,9 @@
     "updated_at": "2026-11-13T08:46:39Z"
   },
   "istio": {
-    "version": "1.32.0",
-    "url": "https://github.com/istio/istio/releases/tag/1.32.0",
-    "updated_at": "2026-11-09T19:11:29Z"
+    "version": "1.32.1",
+    "url": "https://github.com/istio/istio/releases/tag/1.32.1",
+    "updated_at": "2026-12-03T10:05:59Z"
   },
   "keepalived": {
     "version": "2.4.3",
