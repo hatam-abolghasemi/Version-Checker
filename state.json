@@ -40,9 +40,9 @@
     "updated_at": "2026-11-25T00:42:42Z"
   },
   "dotnet": {
-    "version": "11.0.0",
-    "url": "https://github.com/dotnet/runtime/releases/tag/v11.0.0",
-    "updated_at": "2026-11-10T17:27:43Z"
+    "version": "11.0.1",
+    "url": "https://github.com/dotnet/runtime/releases/tag/v11.0.1",
+    "updated_at": "2026-12-08T20:52:26Z"
   },
   "elasticsearch": {
     "version": "9.6.0",
@@ -80,14 +80,14 @@
     "updated_at": "2026-12-03T10:05:59Z"
   },
   "go": {
-    "version": "1.27.4",
-    "url": "https://github.com/golang/go/releases/tag/go1.27.4",
-    "updated_at": "2026-11-10T17:27:43Z"
+    "version": "1.27.5",
+    "url": "https://github.com/golang/go/releases/tag/go1.27.5",
+    "updated_at": "2026-12-08T20:52:26Z"
   },
   "grafana": {
-    "version": "13.3.2",
-    "url": "https://github.com/grafana/grafana/releases/tag/v13.3.2",
-    "updated_at": "2026-11-25T00:42:42Z"
+    "version": "13.4.0",
+    "url": "https://github.com/grafana/grafana/releases/tag/v13.4.0",
+    "updated_at": "2026-12-08T20:52:26Z"
   },
   "haproxy": {
     "version": "3.5.0",
