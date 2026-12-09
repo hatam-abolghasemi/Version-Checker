@@ -129,9 +129,9 @@
     "updated_at": "2026-10-30T13:18:12Z"
   },
   "kubernetes": {
-    "version": "1.37.3",
-    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.37.3",
-    "updated_at": "2026-11-25T19:19:31Z"
+    "version": "1.37.4",
+    "url": "https://github.com/kubernetes/kubernetes/releases/tag/v1.37.4",
+    "updated_at": "2026-12-09T05:17:43Z"
   },
   "kubespray": {
     "version": "2.32.0",
