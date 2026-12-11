@@ -179,9 +179,9 @@
     "updated_at": "2026-11-19T18:28:55Z"
   },
   "prometheus": {
-    "version": "3.16.0",
-    "url": "https://github.com/prometheus/prometheus/releases/tag/v3.16.0",
-    "updated_at": "2026-11-05T18:30:25Z"
+    "version": "3.17.0",
+    "url": "https://github.com/prometheus/prometheus/releases/tag/v3.17.0",
+    "updated_at": "2026-12-11T17:36:09Z"
   },
   "proxmox": {
     "version": "9.3-1",
