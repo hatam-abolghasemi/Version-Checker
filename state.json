@@ -1,8 +1,8 @@
 {
   "argocd": {
-    "version": "3.6.6",
-    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.6",
-    "updated_at": "2026-12-10T08:28:11Z"
+    "version": "3.6.7",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.7",
+    "updated_at": "2026-12-16T07:44:19Z"
   },
   "beats": {
     "version": "9.6.0",
@@ -55,9 +55,9 @@
     "updated_at": "2026-12-10T08:28:11Z"
   },
   "etcd": {
-    "version": "3.7.4",
-    "url": "https://github.com/etcd-io/etcd/releases/tag/v3.7.4",
-    "updated_at": "2026-11-19T01:29:50Z"
+    "version": "3.7.5",
+    "url": "https://github.com/etcd-io/etcd/releases/tag/v3.7.5",
+    "updated_at": "2026-12-16T07:44:19Z"
   },
   "fluent-bit": {
     "version": "5.2.2",
@@ -75,9 +75,9 @@
     "updated_at": "2026-10-30T13:18:12Z"
   },
   "gitlab-runner": {
-    "version": "19.6.2",
-    "url": "https://github.com/gitlabhq/gitlab-runner/releases/tag/v19.6.2",
-    "updated_at": "2026-12-03T10:05:59Z"
+    "version": "19.7.0",
+    "url": "https://github.com/gitlabhq/gitlab-runner/releases/tag/v19.7.0",
+    "updated_at": "2026-12-16T07:44:19Z"
   },
   "go": {
     "version": "1.27.5",
