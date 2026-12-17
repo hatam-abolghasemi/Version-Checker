@@ -10,9 +10,9 @@
     "updated_at": "2026-12-07T23:32:55Z"
   },
   "ceph": {
-    "version": "21.2.0",
-    "url": "https://github.com/ceph/ceph/releases/tag/v21.2.0",
-    "updated_at": "2026-11-04T02:19:37Z"
+    "version": "21.2.1",
+    "url": "https://github.com/ceph/ceph/releases/tag/v21.2.1",
+    "updated_at": "2026-12-17T06:27:39Z"
   },
   "cert-manager": {
     "version": "1.21.3",
