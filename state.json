@@ -65,9 +65,9 @@
     "updated_at": "2026-12-15T16:15:32Z"
   },
   "gateway-api": {
-    "version": "1.7.0",
-    "url": "https://github.com/kubernetes-sigs/gateway-api/releases/tag/v1.7.0",
-    "updated_at": "2026-10-29T19:43:50Z"
+    "version": "1.7.1",
+    "url": "https://github.com/kubernetes-sigs/gateway-api/releases/tag/v1.7.1",
+    "updated_at": "2026-12-18T22:27:22Z"
   },
   "gitlab": {
     "version": "19.5.1",
