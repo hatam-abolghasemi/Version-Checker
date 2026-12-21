@@ -10,9 +10,9 @@
     "updated_at": "2026-12-07T23:32:55Z"
   },
   "ceph": {
-    "version": "21.2.1",
-    "url": "https://github.com/ceph/ceph/releases/tag/v21.2.1",
-    "updated_at": "2026-12-17T06:27:39Z"
+    "version": "21.2.2",
+    "url": "https://github.com/ceph/ceph/releases/tag/v21.2.2",
+    "updated_at": "2026-12-21T17:14:09Z"
   },
   "cert-manager": {
     "version": "1.22.0",
@@ -114,9 +114,9 @@
     "url": "https://github.com/acassen/keepalived/releases/tag/v2.4.3"
   },
   "keycloak": {
-    "version": "26.8.3",
-    "url": "https://github.com/keycloak/keycloak/releases/tag/26.8.3",
-    "updated_at": "2026-12-15T16:15:32Z"
+    "version": "26.8.4",
+    "url": "https://github.com/keycloak/keycloak/releases/tag/26.8.4",
+    "updated_at": "2026-12-21T17:14:09Z"
   },
   "kibana": {
     "version": "9.6.0",
