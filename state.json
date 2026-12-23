@@ -90,9 +90,9 @@
     "updated_at": "2026-12-22T18:18:32Z"
   },
   "haproxy": {
-    "version": "3.5.1",
-    "url": "https://www.haproxy.org/#:~:text=3.5.1",
-    "updated_at": "2026-12-17T18:39:19Z"
+    "version": "3.5.2",
+    "url": "https://www.haproxy.org/#:~:text=3.5.2",
+    "updated_at": "2026-12-23T17:43:26Z"
   },
   "harbor": {
     "version": "2.16.0",
@@ -204,8 +204,8 @@
     "updated_at": "2026-12-22T18:18:32Z"
   },
   "sentry": {
-    "version": "26.12.1",
-    "url": "https://github.com/getsentry/self-hosted/releases/tag/26.12.1",
-    "updated_at": "2026-12-18T18:41:22Z"
+    "version": "26.12.2",
+    "url": "https://github.com/getsentry/self-hosted/releases/tag/26.12.2",
+    "updated_at": "2026-12-23T17:43:26Z"
   }
 }
