@@ -60,9 +60,9 @@
     "updated_at": "2026-12-16T07:44:19Z"
   },
   "fluent-bit": {
-    "version": "5.2.2",
-    "url": "https://github.com/fluent/fluent-bit/releases/tag/v5.2.2",
-    "updated_at": "2026-12-15T16:15:32Z"
+    "version": "5.2.3",
+    "url": "https://github.com/fluent/fluent-bit/releases/tag/v5.2.3",
+    "updated_at": "2027-01-01T03:47:40Z"
   },
   "gateway-api": {
     "version": "1.7.1",
